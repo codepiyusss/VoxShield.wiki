@@ -1,19 +1,19 @@
 ## VoxShield Documentation
 
-- [[Home]]
+**[[Home]]**
 
-- [[System Architecture]]
+**[[System Architecture]]**
 
-- [[Audio Feature Extraction]]
+**[[Audio Feature Extraction]]**
 
-- [[Feature Vector Construction]]
+**[[Feature Vector Construction]]**
 
-- [[Machine Learning Algorithms]]
+**[[Machine Learning Algorithms]]**
 
-- [[Model Training]]
+**[[Model Training]]**
 
-- [[Model Evaluation]]
+**[[Model Evaluation]]**
 
-- [[Confidence Score]]
+**[[Confidence Score]]**
 
-- [[Real-Time Detection]]
+**[[Real-Time Detection]]**
