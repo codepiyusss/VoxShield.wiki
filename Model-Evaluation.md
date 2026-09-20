@@ -24,24 +24,24 @@ _The exact positive-class terminology depends on how labels are encoded._
 ## Important Metrics
 **Precision**
 
-Of the samples predicted as FAKE, how many were actually FAKE?
+- Of the samples predicted as FAKE, how many were actually FAKE?
 
 **Recall**
 
-Of the actual FAKE samples, how many did the model identify?
+- Of the actual FAKE samples, how many did the model identify?
 
 **F1 Score**
 
-The harmonic mean of precision and recall.
+- The harmonic mean of precision and recall.
 
 **Accuracy**
 
-The proportion of correctly classified samples.
+- The proportion of correctly classified samples.
 
 **Security Relevance**
 
-False negatives are particularly important because a synthetic voice may be classified as REAL.
+- False negatives are particularly important because a synthetic voice may be classified as REAL.
 
-False positives also matter because genuine speakers may be incorrectly flagged.
+- False positives also matter because genuine speakers may be incorrectly flagged.
 
-The relative importance of these errors depends on the intended use and operating threshold.
+- The relative importance of these errors depends on the intended use and operating threshold.
