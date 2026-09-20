@@ -5,7 +5,7 @@ VoxShield is an audio-based machine learning system designed to identify potenti
 The system analyzes audio signals and extracts acoustic features that are used by classical machine learning classifiers to distinguish between real and synthetic or manipulated speech.
 
 ---
-### Core Technologies
+# Core Technologies
 * Python
 * Librosa
 * NumPy
@@ -15,13 +15,13 @@ The system analyzes audio signals and extracts acoustic features that are used b
 * Vite
 
 ---
-## Machine Learning Approach
+# Machine Learning Approach
 
 VoxShield uses handcrafted audio feature extraction combined with supervised machine learning.
 
 The model evaluates acoustic characteristics of an audio recording rather than relying on speech transcription or semantic analysis.
 
 ---
-## Documentation Scope
+# Documentation Scope
 
 This Wiki explains the internal processing pipeline, feature engineering, classification algorithms, evaluation methodology, and system limitations.
