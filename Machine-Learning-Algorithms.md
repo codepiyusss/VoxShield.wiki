@@ -13,7 +13,7 @@ The final deployed classifier should be documented based on the actual training 
 Do not claim that one algorithm is superior until your evaluation confirms it.
 
 # Supervised Learning
-### Definition
+## Definition
 
 Supervised learning trains a model using examples containing both input data and corresponding labels.
 
